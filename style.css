@@ -1,0 +1,1646 @@
+/* =========================================
+   MEMORIES WITH CIMIT MAITRI
+   SKY BLUE MEMORY WEBSITE
+========================================= */
+
+
+/* =========================================
+   GOOGLE FONT
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* =========================================
+   ROOT / VARIABLES
+========================================= */
+
+:root {
+
+    --sky: #a9dcf5;
+    --sky-light: #dff4ff;
+    --sky-pale: #f2fbff;
+
+    --blue: #4b9dcc;
+    --blue-dark: #286f9b;
+
+    --white: #ffffff;
+
+    --text: #355466;
+    --text-light: #6e8998;
+
+    --border: rgba(75, 157, 204, 0.18);
+
+    --shadow:
+        0 20px 50px rgba(55, 126, 163, 0.12);
+
+    --radius: 28px;
+
+}
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    color: var(--text);
+
+    background:
+        linear-gradient(
+            180deg,
+            #e8f8ff 0%,
+            #f8fcff 35%,
+            #ffffff 70%,
+            #eaf8ff 100%
+        );
+
+    line-height: 1.8;
+
+    overflow-x: hidden;
+
+}
+
+
+img {
+
+    display: block;
+
+    width: 100%;
+
+}
+
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    height: 75px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 7%;
+
+    background: rgba(255, 255, 255, 0.78);
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.8);
+
+    z-index: 1000;
+
+}
+
+
+.nav-logo {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 20px;
+
+    color: var(--blue-dark);
+
+    letter-spacing: 0.3px;
+
+}
+
+
+.nav-links {
+
+    display: flex;
+
+    gap: 30px;
+
+}
+
+
+.nav-links a {
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    color: var(--text-light);
+
+    transition: 0.3s ease;
+
+    position: relative;
+
+}
+
+
+.nav-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -6px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--blue);
+
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+
+}
+
+
+.nav-links a:hover {
+
+    color: var(--blue-dark);
+
+}
+
+
+.nav-links a:hover::after {
+
+    width: 100%;
+
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 130px 20px 100px;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            180deg,
+            #b9e6fa 0%,
+            #d9f3ff 55%,
+            #f5fcff 100%
+        );
+
+}
+
+
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.28);
+
+    top: -180px;
+    left: -160px;
+
+}
+
+
+.hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.2);
+
+    right: -180px;
+    bottom: -180px;
+
+}
+
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 5;
+
+    max-width: 850px;
+
+}
+
+
+.eyebrow {
+
+    text-transform: lowercase;
+
+    letter-spacing: 3px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    color: var(--blue);
+
+    margin-bottom: 15px;
+
+}
+
+
+.hero h1 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: clamp(55px, 8vw, 105px);
+
+    font-weight: 400;
+
+    line-height: 0.98;
+
+    color: #2c708f;
+
+    margin-bottom: 30px;
+
+}
+
+
+.hero h1 span {
+
+    color: #ffffff;
+
+    text-shadow:
+        0 3px 15px rgba(55, 130, 165, 0.18);
+
+}
+
+
+.hero-subtitle {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    font-size: 15px;
+
+    color: #557586;
+
+    line-height: 1.9;
+
+}
+
+
+.button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-top: 35px;
+
+    padding: 14px 28px;
+
+    border-radius: 50px;
+
+    background: #ffffff;
+
+    color: var(--blue-dark);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    box-shadow: 0 10px 30px rgba(57, 128, 162, 0.12);
+
+    transition: 0.3s ease;
+
+}
+
+
+.button:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 15px 35px rgba(57, 128, 162, 0.2);
+
+}
+
+
+.scroll-hint {
+
+    position: absolute;
+
+    bottom: 30px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-size: 11px;
+
+    color: #6792a7;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================
+   CLOUDS
+========================================= */
+
+.cloud {
+
+    position: absolute;
+
+    background: rgba(255,255,255,0.82);
+
+    border-radius: 100px;
+
+    filter: blur(0.2px);
+
+    opacity: 0.8;
+
+}
+
+
+.cloud::before,
+.cloud::after {
+
+    content: "";
+
+    position: absolute;
+
+    background: inherit;
+
+    border-radius: 50%;
+
+}
+
+
+.cloud-1 {
+
+    width: 180px;
+    height: 50px;
+
+    top: 18%;
+    left: 8%;
+
+    animation: floatCloud 8s ease-in-out infinite;
+
+}
+
+
+.cloud-1::before {
+
+    width: 70px;
+    height: 70px;
+
+    left: 25px;
+    bottom: 15px;
+
+}
+
+
+.cloud-1::after {
+
+    width: 90px;
+    height: 90px;
+
+    right: 25px;
+    bottom: 10px;
+
+}
+
+
+.cloud-2 {
+
+    width: 220px;
+    height: 55px;
+
+    right: 8%;
+    top: 32%;
+
+    animation: floatCloud 10s ease-in-out infinite reverse;
+
+}
+
+
+.cloud-2::before {
+
+    width: 80px;
+    height: 80px;
+
+    left: 30px;
+    bottom: 15px;
+
+}
+
+
+.cloud-2::after {
+
+    width: 95px;
+    height: 95px;
+
+    right: 30px;
+    bottom: 8px;
+
+}
+
+
+@keyframes floatCloud {
+
+    0%,
+    100% {
+
+        transform: translateX(0);
+
+    }
+
+    50% {
+
+        transform: translateX(25px);
+
+    }
+
+}
+
+
+/* =========================================
+   GENERAL SECTION
+========================================= */
+
+.section {
+
+    padding: 120px 7%;
+
+    position: relative;
+
+}
+
+
+.section-heading {
+
+    max-width: 750px;
+
+    margin: 0 auto 65px;
+
+}
+
+
+.section-heading.center {
+
+    text-align: center;
+
+}
+
+
+.section-heading h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: clamp(40px, 5vw, 65px);
+
+    font-weight: 400;
+
+    line-height: 1.15;
+
+    color: var(--blue-dark);
+
+    margin-bottom: 25px;
+
+}
+
+
+.section-heading > p:last-child {
+
+    color: var(--text-light);
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+}
+
+
+/* =========================================
+   PHOTO GRID
+========================================= */
+
+.photo-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 28px;
+}
+
+
+.photo-card {
+    position: relative;
+    overflow: hidden;
+    background: white;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    transition: 0.4s ease;
+
+    /* supaya kotak putih menyesuaikan foto */
+    width: fit-content;
+    max-width: 100%;
+}
+
+
+.photo-card:hover {
+    transform: translateY(-8px) rotate(0deg);
+    box-shadow:
+        0 25px 60px rgba(55,126,163,0.2);
+}
+
+
+.photo-card:nth-child(1) {
+    transform: rotate(-1.5deg);
+}
+
+
+.photo-card:nth-child(2) {
+    transform: rotate(1.2deg);
+}
+
+
+.photo-card:nth-child(3) {
+    transform: rotate(-1deg);
+}
+
+
+.photo-card:nth-child(4) {
+    transform: rotate(1.5deg);
+}
+
+
+/* FOTO PORTRAIT 9:16 */
+
+.photo-card img {
+    display: block;
+
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 15px;
+
+    margin: 0 auto;
+}
+
+
+.photo-card.large img {
+    width: 280px;
+    height: auto;
+}
+
+
+.photo-label {
+    padding: 14px 10px 8px;
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 18px;
+
+    color: var(--blue-dark);
+
+    text-align: center;
+}
+
+
+/* =========================================
+   LETTER SECTION
+========================================= */
+
+.letter-section {
+
+    padding: 130px 7%;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            #eefaff,
+            #ffffff
+        );
+
+}
+
+
+.letter-wrap {
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 70px;
+
+    align-items: start;
+
+}
+
+
+/* =========================================
+   LETTER PHOTO
+========================================= */
+
+.letter-photo {
+
+    position: sticky;
+
+    top: 120px;
+
+    padding: 14px;
+
+    background: white;
+
+    box-shadow: var(--shadow);
+
+    transform: rotate(-3deg);
+
+    border-radius: 5px;
+
+}
+
+
+.letter-photo img {
+
+    width: 100%;
+
+    height: 620px;
+
+    object-fit: contain;
+
+}
+
+
+.tape {
+
+    position: absolute;
+
+    width: 100px;
+
+    height: 30px;
+
+    background: rgba(175, 224, 244, 0.75);
+
+    top: -14px;
+
+    left: 50%;
+
+    transform: translateX(-50%) rotate(-2deg);
+
+}
+
+
+/* =========================================
+   LETTER
+========================================= */
+
+.letter {
+
+    background: rgba(255,255,255,0.8);
+
+    padding: 65px 65px;
+
+    border-radius: var(--radius);
+
+    border: 1px solid var(--border);
+
+    box-shadow: var(--shadow);
+
+}
+
+
+.letter h2 {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: clamp(40px, 4vw, 60px);
+
+    font-weight: 400;
+
+    color: var(--blue-dark);
+
+    line-height: 1.15;
+
+    margin-bottom: 40px;
+
+}
+
+
+.letter p {
+
+    font-size: 14px;
+
+    color: #597383;
+
+    line-height: 2;
+
+    margin-bottom: 25px;
+
+}
+
+
+.letter strong {
+
+    color: #357fa7;
+
+    font-weight: 600;
+
+}
+
+
+.letter em {
+
+    color: #6d91a3;
+
+}
+
+
+.letter hr {
+
+    border: 0;
+
+    border-top: 1px dashed #b9ddec;
+
+    margin: 45px 0;
+
+}
+
+
+/* =========================================
+   LETTER HIGHLIGHTS
+========================================= */
+
+.highlight {
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 30px !important;
+
+    color: var(--blue-dark) !important;
+
+    text-align: center;
+
+    margin: 40px 0 !important;
+
+}
+
+
+.quote {
+
+    padding: 25px 30px;
+
+    margin: 35px 0 !important;
+
+    background: #eaf8ff;
+
+    border-left: 4px solid #8dcce9;
+
+    border-radius: 0 18px 18px 0;
+
+    color: #347da3 !important;
+
+    font-size: 16px !important;
+
+}
+
+
+.final-message {
+
+    text-align: center;
+
+    margin: 55px 0 !important;
+
+    padding: 35px 20px;
+
+    border-radius: 25px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #dff4ff,
+            #f5fcff
+        );
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 28px !important;
+
+    line-height: 1.5 !important;
+
+    color: #317b9e !important;
+
+}
+
+
+.closing {
+
+    text-align: right;
+
+    margin-top: 60px !important;
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 20px !important;
+
+    color: var(--blue-dark) !important;
+
+}
+
+
+/* =========================================
+   CHILDREN SECTION
+========================================= */
+
+.children-section {
+
+    background: #f5fcff;
+
+}
+
+
+.children-grid {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 28px;
+
+}
+
+
+.child-card {
+
+    background: rgba(255,255,255,0.9);
+
+    border: 1px solid var(--border);
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    box-shadow: 0 15px 40px rgba(60,130,165,0.08);
+
+    transition: 0.35s ease;
+
+}
+
+
+.child-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 25px 50px rgba(60,130,165,0.15);
+
+}
+
+
+.child-card img {
+
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 18px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.child-card h3 {
+
+    font-family: 'DM Serif Display', serif;
+
+    color: var(--blue-dark);
+
+    font-size: 27px;
+
+    font-weight: 400;
+
+    margin-bottom: 12px;
+
+}
+
+
+.child-card p {
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    color: var(--text-light);
+
+}
+
+
+/* =========================================
+   FINAL SECTION
+========================================= */
+
+.final-section {
+
+    min-height: 75vh;
+
+    padding: 120px 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            #dff4ff,
+            #a9dcf5
+        );
+
+}
+
+
+.final-section::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 600px;
+
+    height: 600px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.22);
+
+    left: -250px;
+
+    bottom: -300px;
+
+}
+
+
+.final-section::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.2);
+
+    right: -200px;
+
+    top: -250px;
+
+}
+
+
+.final-cloud {
+
+    font-size: 65px;
+
+    margin-bottom: 25px;
+
+    animation: floating 4s ease-in-out infinite;
+
+}
+
+
+@keyframes floating {
+
+    0%,
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-12px);
+
+    }
+
+}
+
+
+.final-section .eyebrow {
+
+    color: #4e91b2;
+
+}
+
+
+.final-section h2 {
+
+    position: relative;
+
+    z-index: 2;
+
+    font-family: 'DM Serif Display', serif;
+
+    font-size: clamp(45px, 6vw, 75px);
+
+    line-height: 1.1;
+
+    font-weight: 400;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 5px 20px rgba(49,120,153,0.15);
+
+    margin-bottom: 25px;
+
+}
+
+
+.final-section p {
+
+    max-width: 600px;
+
+    position: relative;
+
+    z-index: 2;
+
+    font-size: 14px;
+
+    color: #4e7487;
+
+}
+
+
+.heart {
+
+    margin-top: 35px;
+
+    font-size: 42px;
+
+    color: white;
+
+    animation: heartbeat 2s ease-in-out infinite;
+
+}
+
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.15);
+
+    }
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    padding: 25px;
+
+    text-align: center;
+
+    background: #8bc9e6;
+
+    color: white;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+
+::-webkit-scrollbar-track {
+
+    background: #eaf8ff;
+
+}
+
+
+::-webkit-scrollbar-thumb {
+
+    background: #a6d9ee;
+
+    border-radius: 20px;
+
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #75bddb;
+
+}
+
+
+/* =========================================
+   RESPONSIVE — TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+
+    .navbar {
+
+        padding: 0 5%;
+
+    }
+
+
+    .nav-links {
+
+        gap: 15px;
+
+    }
+
+
+    .letter-wrap {
+
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+
+    }
+
+
+    .letter-photo {
+
+        position: relative;
+
+        top: 0;
+
+        max-width: 550px;
+
+        margin: auto;
+
+        width: 100%;
+
+    }
+
+
+    .letter-photo img {
+
+        height: 500px;
+
+    }
+
+
+    .children-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE — MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+
+    .navbar {
+
+        height: auto;
+
+        min-height: 65px;
+
+        padding: 14px 5%;
+
+        flex-direction: column;
+
+        gap: 8px;
+
+    }
+
+
+    .nav-logo {
+
+        font-size: 17px;
+
+    }
+
+
+    .nav-links {
+
+        gap: 14px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+
+    .nav-links a {
+
+        font-size: 10px;
+
+    }
+
+
+    .hero {
+
+        padding-top: 150px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 55px;
+
+    }
+
+
+    .hero-subtitle {
+
+        font-size: 13px;
+
+    }
+
+
+    .section {
+
+        padding: 85px 5%;
+
+    }
+
+
+    .section-heading {
+
+        margin-bottom: 45px;
+
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 40px;
+
+    }
+
+
+    .photo-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+    }
+
+
+    .photo-card:nth-child(n) {
+
+        transform: rotate(0deg);
+
+    }
+
+
+    /* FOTO FULL DI HP JUGA */
+
+    .photo-card img,
+    .photo-card.large img {
+
+        height: auto;
+
+        object-fit: contain;
+
+    }
+
+
+    .letter-section {
+
+        padding: 80px 5%;
+
+    }
+
+
+    .letter-wrap {
+
+        gap: 40px;
+
+    }
+
+
+    .letter {
+
+        padding: 40px 25px;
+
+    }
+
+
+    .letter h2 {
+
+        font-size: 40px;
+
+    }
+
+
+    .letter p {
+
+        font-size: 13px;
+
+        line-height: 1.9;
+
+    }
+
+
+    .letter-photo img {
+
+        height: 400px;
+
+    }
+
+
+    .children-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .child-card img {
+
+        height: auto;
+
+        object-fit: contain;
+
+    }
+
+
+    .final-section {
+
+        min-height: 65vh;
+
+        padding: 90px 25px;
+
+    }
+
+
+    .final-section h2 {
+
+        font-size: 45px;
+
+    }
+
+}
+
+/* =========================================
+   INDIVIDUAL MESSAGE CARDS
+========================================= */
+
+.children-grid {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 28px;
+}
+
+
+.child-card {
+    background: rgba(255, 255, 255, 0.9);
+
+    border: 1px solid rgba(75, 157, 204, 0.18);
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    box-shadow:
+        0 15px 40px rgba(60, 130, 165, 0.08);
+
+    transition: all 0.35s ease;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* dekorasi kecil di bagian atas kartu */
+
+.child-card::before {
+    content: "☁️";
+
+    position: absolute;
+
+    top: 18px;
+    right: 22px;
+
+    font-size: 24px;
+
+    opacity: 0.7;
+}
+
+
+.child-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 25px 55px rgba(60, 130, 165, 0.15);
+}
+
+
+/* nama anak */
+
+.child-card h3 {
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 30px;
+
+    font-weight: 400;
+
+    color: #286f9b;
+
+    margin-bottom: 20px;
+
+    padding-right: 45px;
+}
+
+
+/* garis kecil di bawah nama */
+
+.child-card h3::after {
+    content: "";
+
+    display: block;
+
+    width: 45px;
+
+    height: 3px;
+
+    margin-top: 10px;
+
+    background: #a9dcf5;
+
+    border-radius: 20px;
+}
+
+
+/* isi ucapan */
+
+.child-card p {
+    font-size: 13px;
+
+    line-height: 2;
+
+    color: #597383;
+
+    white-space: normal;
+}
+
+
+/* responsive HP */
+
+@media (max-width: 700px) {
+
+    .children-grid {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .child-card {
+        padding: 28px;
+    }
+
+    .child-card h3 {
+        font-size: 27px;
+    }
+
+    .child-card p {
+        font-size: 13px;
+
+        line-height: 1.9;
+    }
+
+}
